@@ -7,6 +7,10 @@ Welcome to the Bookstore API documentation. This API provides endpoints for mana
 http://localhost:3000/api
 ```
 
+
+
+
+
 ## Authentication
 
 The API uses JWT tokens for authentication. Tokens are set as HTTP-only cookies upon successful login.
